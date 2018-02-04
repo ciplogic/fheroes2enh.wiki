@@ -22,7 +22,7 @@ Gameeplay changes:
 
 - moving in/out of boat has a penalty but it doesn't take all movement points (excluding are not many remaining)
 
-- Quick Combat! It can be enabled in config file "heroes2.cfg" 
+- Quick Combat! 
 
 
 ## Plans for future
@@ -31,8 +31,4 @@ First of all, there are constant small improvements in code as we speak. Feel fr
 
 In long term plans I see few plans: 
 
-- improve the computer AI
-
-- improve performance of animations
-
-- try to use a modern toolkit to draw. The code works with a lot of handwritten code on top of SDL and a buggy (at least on my machine) SDL2. Ideally, it should run with Cairo or Qt (Qt will be investigated first, as Qt will remove some other areas of code which is ugly: disk navigation). This could mean that it would be possible to use gradients for drawing and Unicode fonts with no hacks and custom defines.
+NONE! In fact I hope to see any improvements people see fit to contribute!
